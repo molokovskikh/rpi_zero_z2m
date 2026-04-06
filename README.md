@@ -1,3 +1,7 @@
+This repo ONLY for Raspberry PI Zero (ARMv6)
+
+May be you need RTL8152B device for support LAN
+
 ```
 git clone https://github.com/molokovskikh/rpi_zero_z2m
 cd rpi_zero_z2m
